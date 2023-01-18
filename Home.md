@@ -1,0 +1,1 @@
+The wiki has been moved to OneNote on the SharePoint site. Please visit it here [https://etsu365.sharepoint.com/:o:/s/VarsityEsports/EmmgKKhSuAZDvL6gkwi-5yAB7fSO_9ugPKxgouG-Rf2eqg?e=hmplfp](https://etsu365.sharepoint.com/:o:/s/VarsityEsports/EmmgKKhSuAZDvL6gkwi-5yAB7fSO_9ugPKxgouG-Rf2eqg?e=hmplfp)
